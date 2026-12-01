@@ -7,8 +7,9 @@ The notebook compares the transformer with a bigram baseline and tests what happ
 ## Files
 
 - [Abai_GPT_TrackB.ipynb](Abai_GPT_TrackB.ipynb) contains the implementation, experiments, and saved outputs.
+- [abai.txt](abai.txt) contains the UTF-8 training corpus of Abai’s Kazakh poetry.
 - [samples.txt](samples.txt) contains ten model-generated stanzas selected by the discriminator. These are synthetic examples.
 
 ## Run the notebook
 
-Open the notebook in Google Colab and select a GPU runtime, or use Jupyter with Python 3, PyTorch, NumPy, and Matplotlib. Running the full notebook requires the original UTF-8 training corpus, `abai.txt`, which is absent from this repository. Place it next to the notebook locally or upload it when prompted in Colab. You can read the saved outputs and samples without the corpus.
+Open the notebook in Google Colab and select a GPU runtime, or use Jupyter with Python 3, PyTorch, NumPy, and Matplotlib. For a local run, keep `abai.txt` next to the notebook and run from the repository directory. If you open only the notebook in Colab, download [abai.txt](abai.txt) from this repository and upload it when prompted.
